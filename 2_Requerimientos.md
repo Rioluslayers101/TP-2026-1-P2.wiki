@@ -26,7 +26,7 @@ monitoreo de progreso).
 
 4. Debe incluir pruebas unitarias para los casos principales.
 
-## Entradas y Salidas
+# Entradas y Salidas
 
 Usuario Nombre, edad, objetivo Asignación de rutina, Objeto
 
