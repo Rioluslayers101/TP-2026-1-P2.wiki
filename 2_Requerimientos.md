@@ -1,4 +1,4 @@
-# Requerimientos funcionales
+## Requerimientos funcionales
 
 1. El sistema debe permitir registrar nuevos usuarios con nombre, edad, y objetivos de entrenamiento.
 
@@ -15,7 +15,7 @@ descanso.
 
 7. El sistema debe permitir buscar usuarios, entrenadores y rutinas por su nombre
 
-# Requerimientos no funcionales
+## Requerimientos no funcionales
 
 1. La interfaz debe ser de línea de comandos (consola), clara y amigable.
 
@@ -26,7 +26,7 @@ monitoreo de progreso).
 
 4. Debe incluir pruebas unitarias para los casos principales.
 
-# Entradas y Salidas
+## Entradas y Salidas
 
 Usuario Nombre, edad, objetivo Asignación de rutina, Objeto
 
