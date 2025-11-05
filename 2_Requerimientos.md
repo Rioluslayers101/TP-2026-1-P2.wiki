@@ -28,6 +28,7 @@ monitoreo de progreso).
 
 ## Entradas y Salidas
 
+Elemento Entradas esperadas Salidas esperadas
 Usuario Nombre, edad, objetivo Asignación de rutina, Objeto
 
 Usuario
